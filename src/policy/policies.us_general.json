@@ -1,0 +1,20 @@
+{
+  "jurisdiction": "us_general",
+  "version": "0.1",
+  "rules": [
+    {
+      "id": "usg_arbitration_general",
+      "topic": "arbitration",
+      "contract_types": ["any"],
+      "severity_if_violate": "UNKNOWN",
+      "requirements": [
+        {
+          "id": "usg_arbitration_note",
+          "type": "info",
+          "description": "Arbitration clauses are common; enforceability depends on facts and jurisdiction. Treat as negotiation risk unless local law rules are loaded."
+        }
+      ],
+      "citations": []
+    }
+  ]
+}

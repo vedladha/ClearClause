@@ -1,0 +1,96 @@
+{
+  "document": { "name": "Sample Lease (WI).pdf", "page_count": 12 },
+  "summary": {
+    "plain_english": "This lease covers rent, late fees, automatic renewal, and security deposit return timing. Several terms may increase tenant risk, including a longer-than-standard deposit return timeline and a renewal clause that may lack clear notice language.",
+    "key_points": [
+      "Security deposit return timing appears to be 30 days (baseline in WI is typically 21 days)",
+      "Lease includes an automatic renewal clause that may not mention written notice requirements",
+      "Late fee language is present but should be clearly specified in the agreement",
+      "Several clauses are negotiable depending on landlord policies"
+    ]
+  },
+  "risk": {
+    "score": 68,
+    "level": "HIGH",
+    "reasons": [
+      "Security deposit return timeline may exceed Wisconsin baseline requirements",
+      "Auto-renewal language may lack clear notice terms",
+      "Late fee enforcement depends on explicit disclosure in the rental agreement"
+    ]
+  },
+  "clauses": [
+    {
+      "id": "cl_wi_001",
+      "type": "SECURITY_DEPOSIT",
+      "topic": "security_deposit",
+      "title": "Security Deposit Return",
+      "severity": "HIGH",
+      "excerpt": "Landlord will return the security deposit within 30 days of move-out, less any lawful deductions.",
+      "text": "Landlord will return the security deposit within 30 days of move-out, less any lawful deductions.",
+      "explanation": "Wisconsin has specific timing requirements for returning security deposits. If the lease states a longer timeframe than allowed, the clause may be noncompliant or unenforceable in that part.",
+      "suggested_edit": "Update the timeline to comply with Wisconsin requirements (e.g., return within 21 days) and clarify what deductions may be taken.",
+      "citations": [
+        {
+          "page": 5,
+          "quote": "return the security deposit within 30 days",
+          "location_hint": "Section 8.2"
+        }
+      ]
+    },
+    {
+      "id": "cl_wi_002",
+      "type": "AUTO_RENEWAL",
+      "topic": "auto_renewal",
+      "title": "Automatic Renewal",
+      "severity": "MEDIUM",
+      "excerpt": "This Lease will automatically renew for an additional one-year term unless terminated prior to expiration.",
+      "text": "This Lease will automatically renew for an additional one-year term unless terminated prior to expiration.",
+      "explanation": "Auto-renewal clauses can be restricted if they renew without proper notice language. The baseline check flags this if notice requirements are missing or unclear.",
+      "suggested_edit": "Add explicit written notice requirements (e.g., tenant may terminate by providing written notice at least X days before lease end).",
+      "citations": [
+        {
+          "page": 2,
+          "quote": "automatically renew for an additional one-year term",
+          "location_hint": "Section 2.1"
+        }
+      ]
+    },
+    {
+      "id": "cl_wi_003",
+      "type": "LATE_FEES",
+      "topic": "late_fees",
+      "title": "Late Rent Fees",
+      "severity": "MEDIUM",
+      "excerpt": "If rent is not received by the 5th day of the month, a late fee may be assessed.",
+      "text": "If rent is not received by the 5th day of the month, a late fee may be assessed.",
+      "explanation": "Late fees are typically permitted only when clearly specified in the rental agreement. This clause mentions a late fee but does not specify an amount, which may create enforceability ambiguity.",
+      "suggested_edit": "Specify the exact late fee amount (or calculation) and ensure it is clearly stated in the agreement.",
+      "citations": [
+        {
+          "page": 1,
+          "quote": "a late fee may be assessed",
+          "location_hint": "Section 1.4"
+        }
+      ]
+    },
+    {
+      "id": "cl_gen_004",
+      "type": "ARBITRATION",
+      "topic": "arbitration",
+      "title": "Arbitration",
+      "severity": "HIGH",
+      "excerpt": "Any dispute arising out of or relating to this Lease shall be resolved by binding arbitration.",
+      "text": "Any dispute arising out of or relating to this Lease shall be resolved by binding arbitration.",
+      "explanation": "Arbitration clauses are common. Enforceability depends on jurisdiction and facts; treat as negotiation risk unless local baseline rules are available.",
+      "suggested_edit": "Consider allowing small claims court or injunctive relief exceptions, and clarify arbitration venue/cost allocation.",
+      "citations": [
+        {
+          "page": 9,
+          "quote": "resolved by binding arbitration",
+          "location_hint": "Section 12.3"
+        }
+      ]
+    }
+  ],
+  "metadata": { "processing_seconds": 28 }
+}

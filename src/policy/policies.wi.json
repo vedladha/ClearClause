@@ -1,0 +1,68 @@
+{
+  "jurisdiction": "wi",
+  "version": "0.1",
+  "rules": [
+    {
+      "id": "wi_security_deposit_return_21d",
+      "topic": "security_deposit",
+      "contract_types": ["lease"],
+      "severity_if_violate": "HIGH",
+      "requirements": [
+        {
+          "id": "wi_sd_deadline",
+          "type": "numeric_max_days",
+          "field": "deposit_return_days",
+          "max_days": 21,
+          "description": "Security deposit must be returned (less lawful withholdings) within 21 days."
+        }
+      ],
+      "citations": [
+        {
+          "title": "Wis. Admin. Code ATCP 134.06(2) Returning security deposits",
+          "url": "https://docs.legis.wisconsin.gov/code/admin_code/atcp/090/134/06?view=section",
+          "quote": "Returning security deposits..."
+        }
+      ]
+    },
+    {
+      "id": "wi_auto_renewal_without_notice",
+      "topic": "auto_renewal",
+      "contract_types": ["lease"],
+      "severity_if_violate": "MEDIUM",
+      "requirements": [
+        {
+          "id": "wi_auto_renewal_notice",
+          "type": "must_have_notice_clause",
+          "description": "Auto-renewal/extension clauses generally require notice; flag if lease attempts auto-renewal without notice language."
+        }
+      ],
+      "citations": [
+        {
+          "title": "Wis. Admin. Code ATCP 134.10(3) Automatic lease renewal without notice",
+          "url": "https://docs.legis.wisconsin.gov/document/administrativecode/ATCP%20134.10%283%29",
+          "quote": "Automatic lease renewal without notice..."
+        }
+      ]
+    },
+    {
+      "id": "wi_late_fee_must_be_in_lease",
+      "topic": "late_fees",
+      "contract_types": ["lease"],
+      "severity_if_violate": "MEDIUM",
+      "requirements": [
+        {
+          "id": "wi_late_fee_disclosure",
+          "type": "must_be_specified",
+          "description": "Late rent fees/penalties may be charged only if specifically provided in the rental agreement."
+        }
+      ],
+      "citations": [
+        {
+          "title": "Wis. Admin. Code ATCP 134.09(8)(a) Late rent fees",
+          "url": "https://docs.legis.wisconsin.gov/document/administrativecode/ATCP%20134.09%282%29%28b%292.",
+          "quote": "Late rent fee... except as specifically provided..."
+        }
+      ]
+    }
+  ]
+}
